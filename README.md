@@ -31,3 +31,5 @@ Synchronize every linked clock so its hand points at the brass 12 o'clock notch,
 `index.html` provides the HUD and canvas shell, `style.css` styles the responsive brass-and-mahogany interface, and `game.js` contains the scene loop, puzzle mechanics, rendering, collision, and procedural Web Audio.
 
 - Update 1
+
+- Update 2
