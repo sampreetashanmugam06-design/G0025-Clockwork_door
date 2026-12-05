@@ -63,3 +63,5 @@ Synchronize every linked clock so its hand points at the brass 12 o'clock notch,
 - Update 16
 
 - Update 17
+
+- Update 18
