@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17130f">
+  <title>G0025: Clockwork Doors</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Clockwork Doors home"><span class="brand-mark">✳</span> G0025 <span class="brand-divider">/</span> CLOCKWORK DOORS</a>
+      <div class="top-meta"><span class="status-dot"></span> CLOCKTOWER VAULT <span class="meta-divider">•</span> FIELD RECORD 025</div>
+    </header>
+    <section class="game-card" aria-label="Clockwork Doors game">
+      <div class="hud" id="hud" aria-live="polite">
+        <div class="hud-cell level-cell"><span class="eyebrow">CURRENT CHAMBER</span><strong id="level-value">—</strong><small id="level-name">Awaiting entry</small></div>
+        <div class="hud-cell"><span class="eyebrow">SCORE</span><strong id="score-value">0000</strong><small>POINTS</small></div>
+        <div class="hud-cell timer-cell"><span class="eyebrow">TIME REMAINING</span><strong id="timer-value">—:—</strong><small>CHAMBER CLOCK</small></div>
+        <div class="hud-cell sync-cell"><span class="eyebrow">SYNCHRONIZED</span><strong id="sync-value">— / —</strong><small id="sync-caption">ALIGN ALL HANDS</small></div>
+        <div class="hud-cell integrity-cell"><span class="eyebrow">INTEGRITY</span><strong id="integrity-value">♥ ♥ ♥</strong><small>ENGINEER VITALS</small></div>
+      </div>
+      <div class="canvas-wrap">
+        <canvas id="game" width="1000" height="600" aria-label="Clocktower puzzle arena"></canvas>
+        <div class="canvas-vignette" aria-hidden="true"></div>
+      </div>
+      <footer class="game-footer">
+        <div class="footer-controls"><span class="keycap">W</span><span class="keycap">A</span><span class="keycap">S</span><span class="keycap">D</span><span class="keycap key-wide">ARROWS</span><span class="control-label">MOVE</span><span class="footer-separator"></span><span class="keycap">Q</span><span class="keycap">E</span><span class="control-label">TURN GEAR</span><span class="footer-separator"></span><span class="keycap">R</span><span class="control-label">RESTART</span></div>
+        <button id="restart-button" class="restart-button" type="button" aria-label="Restart game">↻ <span>RESTART</span></button>
+      </footer>
+    </section>
+    <p class="page-note"><span>AN AUTOMATON'S PUZZLE</span><span>NO TWO TICKS ALIKE <i>✳</i></span></p>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>

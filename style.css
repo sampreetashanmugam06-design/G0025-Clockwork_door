@@ -1,0 +1,78 @@
+:root {
+  color-scheme: dark;
+  --ink: #17130f;
+  --panel: #211a14;
+  --panel-light: #2b2118;
+  --brass: #d3a657;
+  --brass-light: #edcc7d;
+  --muted: #8d7e6c;
+  --cream: #f0dfc1;
+  font-family: system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  min-width: 340px;
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  color: var(--cream);
+  background:
+    radial-gradient(ellipse at 50% 40%, rgba(84, 55, 30, .18), transparent 55%),
+    repeating-linear-gradient(45deg, transparent 0 3px, rgba(255,255,255,.012) 3px 4px),
+    #17130f;
+}
+
+button { font: inherit; }
+
+.game-shell { width: min(1080px, calc(100vw - 48px)); margin: 34px auto; }
+.topbar, .page-note { display: flex; align-items: center; justify-content: space-between; }
+.topbar { height: 45px; margin-bottom: 15px; }
+.brand { color: #e8d5b6; text-decoration: none; font-size: 11px; font-weight: 700; letter-spacing: .13em; }
+.brand-mark { color: var(--brass); font-size: 18px; vertical-align: -2px; margin-right: 7px; }
+.brand-divider, .meta-divider { color: #655749; margin: 0 7px; }
+.top-meta, .page-note { color: #847463; font: 9px 'DM Mono', monospace; letter-spacing: .12em; }
+.status-dot { display: inline-block; width: 6px; height: 6px; margin-right: 7px; border-radius: 50%; background: #89a278; box-shadow: 0 0 8px #89a278; }
+.game-card { overflow: hidden; border: 1px solid #55432e; border-radius: 7px; background: #211a14; box-shadow: 0 24px 70px #080604, 0 0 0 5px rgba(155,113,61,.05); }
+.hud { display: grid; grid-template-columns: 1.2fr .8fr 1fr 1fr .9fr; min-height: 78px; border-bottom: 1px solid #4b3b2b; background: linear-gradient(180deg, #30251b, #261e17); }
+.hud-cell { display: flex; flex-direction: column; justify-content: center; padding: 11px 20px; border-left: 1px solid rgba(147,112,69,.15); }
+.hud-cell:first-child { border-left: 0; }
+.eyebrow, .hud-cell small { color: #95816a; font: 8px 'DM Mono', monospace; letter-spacing: .11em; }
+.hud-cell strong { margin: 2px 0; color: #efdfc2; font: 600 18px 'DM Mono', monospace; letter-spacing: .04em; }
+.level-cell strong { color: var(--brass-light); font: 700 16px 'Playfair Display', serif; }
+.timer-cell strong { color: #eac776; font-size: 21px; }
+.sync-cell strong { color: #a9c394; }
+.integrity-cell strong { color: #d28565; font-size: 14px; letter-spacing: .16em; }
+.canvas-wrap { position: relative; background: #211a14; }
+canvas { display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; }
+.canvas-vignette { position: absolute; inset: 0; pointer-events: none; box-shadow: inset 0 0 90px rgba(8,5,3,.36); }
+.game-footer { min-height: 47px; display: flex; align-items: center; justify-content: space-between; padding: 0 16px; border-top: 1px solid #493a2a; background: #251d16; }
+.footer-controls { display: flex; align-items: center; gap: 5px; }
+.keycap { min-width: 17px; padding: 3px 5px; text-align: center; border: 1px solid #67533a; border-radius: 3px; color: #d5bd90; background: #33271b; font: 8px 'DM Mono', monospace; }
+.key-wide { margin-left: 4px; padding-inline: 8px; }
+.control-label { margin: 0 10px 0 3px; color: #8e7c68; font: 8px 'DM Mono', monospace; letter-spacing: .08em; }
+.footer-separator { height: 17px; margin: 0 7px; border-left: 1px solid #55432e; }
+.restart-button { padding: 7px 10px; border: 1px solid #67533a; border-radius: 3px; color: #d9c196; background: #30251a; cursor: pointer; font: 9px 'DM Mono', monospace; letter-spacing: .08em; transition: background .15s, border-color .15s; }
+.restart-button:hover { border-color: var(--brass); background: #40301e; }
+.restart-button:first-letter { color: var(--brass-light); font-size: 14px; }
+.page-note { margin: 14px 2px 0; font-size: 8px; }
+.page-note i { color: var(--brass); font-style: normal; }
+
+@media (max-width: 720px) {
+  .game-shell { width: calc(100vw - 20px); margin: 15px auto; }
+  .top-meta { font-size: 7px; }
+  .hud { grid-template-columns: repeat(5, 1fr); min-height: 67px; }
+  .hud-cell { padding: 8px 7px; }
+  .eyebrow, .hud-cell small { font-size: 6px; letter-spacing: .04em; }
+  .hud-cell strong { font-size: 13px; }
+  .level-cell strong { font-size: 12px; }
+  .timer-cell strong { font-size: 15px; }
+  .integrity-cell strong { font-size: 10px; }
+  .footer-controls { gap: 3px; }
+  .control-label { margin-right: 4px; font-size: 6px; }
+  .footer-separator { margin-inline: 3px; }
+  .restart-button { padding: 6px; }
+  .restart-button span { display: none; }
+}
